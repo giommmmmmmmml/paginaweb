@@ -16,16 +16,12 @@ Características principales
 
 -Código limpio, ordenado y fácil de mantener
 
--Demo del Prototipo (Figma)
-
 -Figma: https://www.figma.com/make/daCHGMaiHcgeo548DHQYcS/Centralized-Information-Hub?node-id=0-1&t=ZpUKoaFDQjlVX2iz-1
 
--Demo del Sitio Web (Versión final)
-
--Demo Web: [ENLACE DE TU PÁGINA AQUÍ]
+-Demo Web: https://giommmmmmmmml.github.io/paginawebm.com/#
 (Puede ser GitHub Pages, Netlify, Vercel, etc.)
 
-🛠️ Tecnologías utilizadas
+Tecnologías utilizadas
 Diseño
 
 Figma
@@ -40,7 +36,7 @@ JavaScript
 
 Visual Studio Code
 
-📂 Estructura del proyecto
+Estructura del proyecto
 /assets
 │── /css
 │── /js
@@ -49,22 +45,11 @@ Visual Studio Code
 index.html
 README.md
 
-▶️ Cómo ejecutar el proyecto localmente
-
-Clonar el repositorio:
-
-git clone https://github.com/[TU-USUARIO]/[TU-REPOSITORIO].git
-
-
-Entrar al proyecto:
-
-cd [TU-REPOSITORIO]
-
+Cómo ejecutar el proyecto localmente
 
 Abrir el archivo:
 
-index.html
-
+inicio.html
 
 O ejecutar usando Live Server en Visual Studio Code.
 
@@ -77,5 +62,4 @@ Autor
 
 Giovanni Adriano Alvarez Vega 
 giovanni.alvarez@tecsup.edu.pe
-GitHub: https://github.com/[TU-USUARIO
-]
+GitHub: https://github.com/giommmmmmmmml
